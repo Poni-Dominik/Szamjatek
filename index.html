@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Találd el a számot!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Találd el a számot!</h1>
+        <p>Gondoltam egy számra 1 és 100 között.</p>
+
+        <div class="status">
+            <p>⏱️ Idő: <span id="timer">0</span> mp</p>
+            <p>🔁 Tipp: <span id="attempts">0</span></p>
+        </div>
+
+        <input type="number" id="guessInput" placeholder="Írd be a tipped">
+        <button onclick="checkGuess()">Tippelés</button>
+        <p id="message"></p>
+        <button onclick="newGame()" id="newGameBtn" style="display:none;">Új játék</button>
+
+        <h2>🏆 Ranglista (Top 5)</h2>
+        <ol id="leaderboard"></ol>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
